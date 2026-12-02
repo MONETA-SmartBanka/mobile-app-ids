@@ -44,7 +44,12 @@
             "btn_multibanking",
             "btn_different_bank"
         ],
-        "settings:limits": [],
+        "settings:limits": [
+            "btn_card_limits",
+            "btn_transfer_limits",
+            "btn_cvak_account",
+            "btn_contact_payments"
+        ],
         "smartbanka:appearance": [
             "btn_language",
             "btn_reorder_products",
