@@ -50,6 +50,9 @@
             "btn_cvak_account",
             "btn_contact_payments"
         ],
+        "settings:limits:transfer_limits": [
+            "btn_save"
+        ],
         "smartbanka:appearance": [
             "btn_language",
             "btn_reorder_products",
