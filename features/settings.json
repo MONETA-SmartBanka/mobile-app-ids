@@ -63,6 +63,11 @@
             "radio_light",
             "radio_dark",
             "btn_confirm"
+        ],
+        "smartbanka:profiles": [
+            "btn_add_profile",
+            "search_field",
+            "profile_card_"
         ]
     }
 }
